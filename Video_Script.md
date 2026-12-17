@@ -1,0 +1,2 @@
+# Walkthrough
+Introduce Team Blue vision and the student opportunity discovery concept. Show the homepage, mobile layout, search and category filters, saving an opportunity, dark mode and learning-path selector. Explain that listings are illustrative and bookmarks are stored locally. Disclose ChatGPT assistance. Show the deployed website and public repository. Record your own demonstration after testing.
